@@ -1,12 +1,12 @@
-* Nhawdge
+* # Nhawdge
   * C#
   * Visual Studio
   * He'S WrItInG hIs OwN gAmE eNgiNe.
-* Aaron
-  * Graphics (pronounced jiraphics)
+* # Aaron
+  * ## Graphics (pronounced jiraphics)
     * Krita
     * XP Pen Star 6 tablet
-  * Sounds
+  * ## Sounds
     * Audacity
       * Recording Instruments (Bass) for sound effects Growl and Bark
       * Editing generated tracks
