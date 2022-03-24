@@ -1,0 +1,3 @@
+* History
+ * It's Just the Wind was originally created for the Brackey's No 7. Game Jam on itch.io for the theme "it's not real".  While development and design began during the game jam, it was not completed in time for final submission.  It was decided to see development of a simple version of the game through to allow us to have a completed product for our studio portfolio.
+ * Steady development is continuing as of 3/24/2022.
