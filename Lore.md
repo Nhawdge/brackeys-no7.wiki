@@ -8,7 +8,19 @@
 
 # Enemies
 * ## Demons
+  * Demon
+    * I had a lot of fun making this.  It's not good, but I had fun.
+  * Bat
+    * Flap Flap.  Flap.
 * ## Aliens
+  * Green Alien
+    * This is my loving tribute to Steve Wozniac, Mike Wozaowski and Wally Szczerbiak.  I can never remember which one is the green guy.
+  * Alien Eye
+    * His blaster was supposed to play "Girls Just want to have fun" while active, but we couldn't afford the music rights.
 * ## Dinosaurs
+  * T-Rex
+    * See "Green T-Rex"
+  * Green T-Rex
+    * despite this T-Rex being green, it does no additional poison damage.  Odd.
 
 # Misc
