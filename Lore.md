@@ -14,9 +14,9 @@
     * Flap Flap.  Flap.
 * ## Aliens
   * Green Alien
-    * This is my loving tribute to Steve Wozniac, Mike Wozaowski and Wally Szczerbiak.  I can never remember which one is the green guy.
-  * Alien Eye
     * His blaster was supposed to play "Girls Just want to have fun" while active, but we couldn't afford the music rights.
+  * Alien Eye
+    * This is my loving tribute to Steve Wozniac, Mike Wozaowski and Wally Szczerbiak.  I can never remember which one is the green guy.
 * ## Dinosaurs
   * T-Rex
     * See "Green T-Rex"
