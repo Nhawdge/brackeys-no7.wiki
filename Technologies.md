@@ -1,6 +1,7 @@
 * # Nhawdge
   * C#
-  * Visual Studio
+  * Visual Studio Code
+  * RayLib-cslo
   * He'S WrItInG hIs OwN gAmE eNgiNe.
 * # Aaron
   * ## Graphics (pronounced jiraphics)
